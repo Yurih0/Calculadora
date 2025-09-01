@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculadora</title>
+</head>
+<body>
+   
+   <div id="resultado"></div>
+
+   <script>
+const calcular = (operator, num1, num2) => {
+    switch (operator) {
+        case '+':
+            return num1 + num2;
+        case '-':
+            return num1 - num2;
+        case '*':
+            return num1 * num2;
+        case '/':
+            return num1 / num2;
+        default:
+            alert ("Operador não válido");
+    }
+};
+
+    let operator = prompt ("escolha um desses operadores: +, -, *, /");
+    let number1 = parseFloat(prompt("Digite o primeiro número:"));
+    let number2 = parseFloat(prompt("Digite o segundo número:"));
+
+    let resultadoDoCalculo = calcular(operator, number1, number2);
+
+
+document.getElementById("resultado").innerHTML = `Resultado: ${resultadoDoCalculo}`;
+
+    </script>
+
+</body>
+</html>
